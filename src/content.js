@@ -26,3 +26,5 @@ export const last = {
   title: 'I wish you the courage to go after what you want.',
   text: 'And if a day gets heavy, remember you have a friend who is on your side.',
 }
+
+export const quote = 'Be yourself, there is no one better.'

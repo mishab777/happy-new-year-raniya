@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import Bow from './Bow.jsx'
-import { first, from, intro, last, name, scrollCue, verse } from './content.js'
+import { first, from, intro, last, name, quote, scrollCue, verse } from './content.js'
 
 export default function HerPage({ ready }) {
   const title = useRef(null)
@@ -45,6 +45,10 @@ export default function HerPage({ ready }) {
       <section className="wish wish-last">
         <h2>{last.title}</h2>
         <p>{last.text}</p>
+      </section>
+
+      <section className="quote">
+        <h2>{quote}</h2>
       </section>
 
       <footer className="end">

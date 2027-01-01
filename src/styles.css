@@ -74,9 +74,12 @@ h1:focus { outline: 0; }
 .verse div { display: grid; gap: .6rem; max-width: 29rem; }
 .verse .source { font-size: 1rem; font-weight: 600; }
 
-.wish-last { background: var(--red); color: #fff; padding-bottom: 4rem; }
+.wish-last { background: var(--red); color: #fff; }
 .wish-last h2 { color: #fff; }
-.end { background: var(--red); color: #fff; padding: 2rem var(--pad) clamp(4rem, 8vw, 6rem); display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; }
+.quote { background: #fff; color: var(--red); padding: clamp(6rem, 13vw, 11rem) var(--pad); }
+.quote h2 { font-size: clamp(3.6rem, 11vw, 10.5rem); line-height: .92; }
+
+.end { background: var(--red); color: #fff; padding: clamp(4rem, 8vw, 6rem) var(--pad); display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; }
 .end .bow { width: clamp(9rem, 16vw, 14rem); }
 .end p { word-spacing: .06em; font-size: clamp(1.75rem, 3.4vw, 3rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.1; }
 
