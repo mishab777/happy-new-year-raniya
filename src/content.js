@@ -8,6 +8,7 @@ export const gift = {
 }
 
 export const intro = 'Inside are three wishes. All of them are yours to keep.'
+export const scrollCue = 'Scroll down to read them'
 
 export const first = {
   title: 'I wish you a year that is kind to you.',

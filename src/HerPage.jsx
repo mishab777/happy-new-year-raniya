@@ -1,9 +1,10 @@
 import { useEffect, useRef } from 'react'
 import Bow from './Bow.jsx'
-import { first, from, intro, last, name, verse } from './content.js'
+import { first, from, intro, last, name, scrollCue, verse } from './content.js'
 
 export default function HerPage({ ready }) {
   const title = useRef(null)
+  const firstWish = useRef(null)
 
   useEffect(() => {
     if (ready) title.current.focus({ preventScroll: true })
@@ -16,10 +17,16 @@ export default function HerPage({ ready }) {
         <h1 ref={title} tabIndex={-1}>{name}</h1>
         <div className="hero-field">
           <p>{intro}</p>
+          <button className="btn cue" onClick={() => firstWish.current.scrollIntoView()}>
+            {scrollCue}
+            <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+              <path d="M10 2v15M3.5 10.5 10 17l6.5-6.5" fill="none" stroke="currentColor" strokeWidth="2.5" />
+            </svg>
+          </button>
         </div>
       </header>
 
-      <section className="wish">
+      <section className="wish" ref={firstWish}>
         <h2>{first.title}</h2>
         <p>{first.text}</p>
       </section>
